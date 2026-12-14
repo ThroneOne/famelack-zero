@@ -1,0 +1,4 @@
+dist/
+frames/
+__pycache__/
+*.pyc

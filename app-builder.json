@@ -1,0 +1,36 @@
+{
+ "app_name": "Famelack Zero",
+ "bin_name": "famelack-zero",
+ "description": "Browse and watch 7,200+ live TV channels from the Famelack public dataset, by country and category, with favorites and search. Unofficial; not affiliated with Famelack LLC.",
+ "package_name": "famelack-zero",
+ "store": {
+  "author": {
+   "display_name": "ThroneOne",
+   "github": "ThroneOne"
+  },
+  "categories": [
+   "Media",
+   "Other"
+  ],
+  "icon": "assets/famelack-zero.png",
+  "license": "MIT",
+  "permissions": {
+   "additional_hardware": false,
+   "background_service": false,
+   "camera": false,
+   "external_display": false,
+   "imu": false,
+   "microphone": false,
+   "network": true
+  },
+  "screenshots": [
+   "assets/screenshot-home.png",
+   "assets/screenshot-countries.png",
+   "assets/screenshot-channels.png"
+  ],
+  "share_code": "FZTV",
+  "summary": "7,200+ live TV channels by country and category",
+  "source_repo": "https://github.com/ThroneOne/famelack-zero"
+ },
+ "version": "0.4.3"
+}
